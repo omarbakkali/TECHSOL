@@ -1,0 +1,29 @@
+TECHSOL V2 — MISE À JOUR CLIENT
+================================
+
+Cette mise à jour ajoute :
+- Calendrier mensuel de disponibilité par service.
+- Réservation directe depuis une date libre.
+- Notifications dans le tableau de bord basées sur le statut actuel.
+- Reçu imprimable pour les réservations confirmées (enregistrement PDF via le navigateur).
+- Liens vers le calendrier et les reçus dans l'espace client.
+
+Compatibilité :
+- Réutilise les tables existantes : utilisateurs, services, reservations.
+- Aucun fichier SQL / migration nécessaire.
+- Conserve la compatibilité du code avec l'ancien environnement PHP du projet.
+
+INSTALLATION SUR INFINITYFREE
+1. Faites une sauvegarde du dossier TECHSOL actuel.
+2. Décompressez TECHSOL_V2_MiseAJour.zip sur votre ordinateur.
+3. Envoyez les fichiers en conservant leur structure dans le dossier où se trouve le projet.
+4. Remplacez uniquement les fichiers fournis par le patch.
+5. NE REMPLACEZ PAS app/config.php ni app/admin_hash.php : ils contiennent vos réglages de connexion et votre compte administrateur.
+6. Ouvrez le site et faites Ctrl+F5.
+
+REÇU PDF
+Le reçu est une page imprimable. Cliquez sur « Imprimer / Enregistrer en PDF », puis choisissez « Enregistrer au format PDF » dans la fenêtre d'impression.
+Il s'agit d'un récapitulatif de réservation, pas d'une preuve de paiement. Le projet ne stocke pas encore les paiements en ligne.
+
+SÉCURITÉ
+Les pages calendrier et reçu sont réservées aux utilisateurs connectés. Le reçu vérifie que la réservation appartient au compte connecté et qu'elle est confirmée.
