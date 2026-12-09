@@ -13,6 +13,3 @@ Application web de réservation et de gestion développée en PHP et SQL (`techs
 - **Frontend** : HTML/PHP, CSS (`assets/main.css`), SVG (`assets/techsol-icon.svg`), composants partagés (`partials/`)
 ```[cite: 4]
 
----
-
-Ila bghiti nbadlo chi 7aja (b7al ila bghiti t3tini l'contenu dyal `README.md` walla `INSTALLATION_V2.txt` li kayn f l'archive bach n7assno walla ndmjouh m3ah), 9olli chno kayn!
